@@ -8,7 +8,7 @@ let package = Package(
         .library(name: "XippiStore", targets: ["XippiStore"])
     ],
     dependencies: [
-        .package(url: "https://github.com/groue/GRDB.swift", exact: "7.12.0")
+        .package(url: "https://github.com/groue/GRDB.swift", exact: "7.12.1")
     ],
     targets: [
         .target(name: "XippiStore", dependencies: [.product(name: "GRDB", package: "GRDB.swift")]),
